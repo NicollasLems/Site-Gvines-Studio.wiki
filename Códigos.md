@@ -1,8 +1,10 @@
 # HTML
 
+
+## Inicio do html 
 Essa área do código HTML inicia a criação do index e adiciona também os links responsáveis pelo css. Além disso é possível observar uma header com 4 refs: "empresa, equipe, parceiros e contato"
 
-``` <!DOCTYPE html>
+```<!DOCTYPE html>
 <html lang="pt-br">
 <head>
   <meta charset="UTF-8">
@@ -21,4 +23,7 @@ Essa área do código HTML inicia a criação do index e adiciona também os lin
       <a href="#parceiros">Nossos Parceiros</a>
       <a href="#contato">Contato</a>
     </nav>
-  </header> 
+  </header>```
+
+
+## Meio do html
