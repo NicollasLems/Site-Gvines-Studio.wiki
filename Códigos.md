@@ -1,7 +1,7 @@
 # HTML
 
 
-## Inicio do html 
+## Início do html 
 Essa área do código HTML inicia a criação do index e adiciona também os links responsáveis pelo css. Além disso é possível observar uma header com 4 refs: "empresa, equipe, parceiros e contato"
 
 ```
