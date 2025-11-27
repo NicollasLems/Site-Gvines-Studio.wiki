@@ -25,7 +25,7 @@
 
 1. <img width="450" height="225" alt="GVINES" src="https://github.com/user-attachments/assets/a145b033-871c-4d56-a2a7-1da4a476afa2" />
 
-2. <img width="300" height="400" alt="Athenes" src="https://github.com/user-attachments/assets/18028ff2-1ac8-483c-8c00-018d6a4b0e28" />
+2. <img width="400" height="400" alt="Athenes" src="https://github.com/user-attachments/assets/18028ff2-1ac8-483c-8c00-018d6a4b0e28" />
 
 3. <img width="500" height="300" alt="Fotita do grupo2" src="https://github.com/user-attachments/assets/8e4aac7d-efb0-4d14-8014-7265d4ab8fc7" />
 
