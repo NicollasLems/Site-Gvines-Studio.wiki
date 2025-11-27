@@ -436,7 +436,7 @@ A parte final do css constitui-se na estilização do footer(rodapé) do site, a
 ```
 
 # JavaScript
-
+## Função Saiba Mais
 O JavaScript foi utilizado apenas para a função "Saiba Mais" gerar um alert mostrando uma mensagem "Em breve" para o usúario
 
 ```JavaScript
