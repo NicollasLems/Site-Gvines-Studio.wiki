@@ -4,7 +4,7 @@
 ## Início do html 
 Essa área do código HTML inicia a criação do index e adiciona também os links responsáveis pelo css. Além disso é possível observar uma header com 4 refs: "empresa, equipe, parceiros e contato"
 
-```
+```html
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
@@ -31,7 +31,8 @@ Essa área do código HTML inicia a criação do index e adiciona também os lin
 ## Meio do html
 
 Essa área é responsavel pelas sections do html, elas contêm o anúncio do jogo Odisseia Solar, a descrição da empresa, os cards de missão, visão e valores, a nossa equipe, a nossa mascote e por fim as empresas parceiras da gvines
-```
+
+```html
 <section class="text-hero">
     <h2>EM BREVE</h2>
     <p>Um jogo sobre lutar contra a escuridão.</p>
@@ -110,7 +111,7 @@ Essa área é responsavel pelas sections do html, elas contêm o anúncio do jog
 
 Na parte final do html temos o footer(rodapé) do site, contendo informações de contato da empresa, o selo de Copyright afim de manter os direitos autorais reservados á empresa e a logo da mesma.
 
-```
+```html
 <footer id="contato">
     <div class="footer-content">
       <div class="footer-contact">
