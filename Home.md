@@ -14,3 +14,4 @@
 
 1. [Códigos](https://github.com/NicollasLems/Site-Gvines-Studio/wiki/C%C3%B3digos)
 2. [Imagens](https://github.com/NicollasLems/Site-Gvines-Studio/wiki/Imagens)
+3. [Vídeo](https://github.com/NicollasLems/Site-Gvines-Studio/wiki/V%C3%ADdeo)
