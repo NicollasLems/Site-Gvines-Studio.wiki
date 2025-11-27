@@ -131,9 +131,9 @@ Na parte final do html temos o footer(rodapé) do site, contendo informações d
 ```
 
 
-## Imagens utilizadas
+# Imagens utilizadas
 
-### Icones
+## Icones
 1. <img width="60" height="60" alt="miniathenes" src="https://github.com/user-attachments/assets/5def3257-5211-4663-a37c-f3816191d508" />
 
 2. <img width="60" height="60" alt="email (2)" src="https://github.com/user-attachments/assets/b9674fd3-6d9c-44b9-a501-e95b125dfa04" />
@@ -142,7 +142,7 @@ Na parte final do html temos o footer(rodapé) do site, contendo informações d
 
 4. <img width="60" height="60" alt="telgv" src="https://github.com/user-attachments/assets/baa0b34c-ea72-4b1c-a60a-10827db01ee5" />
 
-### Empresas parceiras
+## Empresas parceiras
 
 1. <img width="250" height="149" alt="4GInovattion" src="https://github.com/user-attachments/assets/3c4910b5-79f2-4025-af35-b197890c349e" />
 
@@ -154,7 +154,7 @@ Na parte final do html temos o footer(rodapé) do site, contendo informações d
 
 5. <img width="250" height="149" alt="Rapportia" src="https://github.com/user-attachments/assets/5232601c-8517-4c51-95d6-27aa614e7310" />
 
-### Gvines
+## Gvines
 
 1. <img width="450" height="225" alt="GVINES" src="https://github.com/user-attachments/assets/a145b033-871c-4d56-a2a7-1da4a476afa2" />
 
