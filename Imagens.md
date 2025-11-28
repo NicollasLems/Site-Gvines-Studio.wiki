@@ -5,7 +5,7 @@
 
 2. <img width="60" height="60" alt="email (2)" src="https://github.com/user-attachments/assets/b9674fd3-6d9c-44b9-a501-e95b125dfa04" /><p>Icone de email para contato</p>
 
-3. <img width="60" height="60" alt="endere" src="https://github.com/user-attachments/assets/809b551d-e33f-449e-aa58-c15046330b74" /> <p>Icone da localização da empresa</p>
+3. <img width="60" height="60" alt="endereço" src="https://github.com/user-attachments/assets/809b551d-e33f-449e-aa58-c15046330b74" /> <p>Icone da localização da empresa</p>
 
 4. <img width="60" height="60" alt="telgv" src="https://github.com/user-attachments/assets/baa0b34c-ea72-4b1c-a60a-10827db01ee5" /> <p>Icone do telefone da empresa</p>
 
